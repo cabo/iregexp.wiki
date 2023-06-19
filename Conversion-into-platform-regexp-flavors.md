@@ -1,0 +1,1 @@
+This page is intended to collect information about and pointers to procedures for converting iregexp to platform flavors, beyond what is already documented in in [Section 5 of draft-ietf-jsonpath-iregexp](https://www.ietf.org/archive/id/draft-ietf-jsonpath-iregexp-07.html#section-5).
